@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "agent-browser": {
+      "commit": "0d418bb0eb2a9b581670bd6ac69f1d0d5e237554",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "website-builder": {
+      "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac",
+      "computedHash": "118c133fa188ed027c3f50b3b5deca9ed1006be9ed64ed7f7c129ba353a705a4",
+      "skillPath": "website-builder/SKILL.md",
+      "source": "flowkit-labs/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

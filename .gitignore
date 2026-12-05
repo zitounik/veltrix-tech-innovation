@@ -1,0 +1,8 @@
+# Large duplicate Woodmart archives
+woodmart-v8.6.8.zip
+parts/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini

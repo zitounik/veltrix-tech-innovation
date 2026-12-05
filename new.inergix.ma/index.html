@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INERGIX — Nouveau site, bientôt en ligne</title>
+  <style>
+    :root {
+      --blue: #0a2f5c;
+      --blue-light: #164a8a;
+      --orange: #f28c28;
+      --bg: #f5f7fa;
+      --text: #24313f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--blue);
+      color: #fff;
+      padding: 20px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(0,0,0,.15);
+    }
+    .logo { font-size: 26px; font-weight: 800; letter-spacing: 2px; }
+    .logo span { color: var(--orange); }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+    }
+    nav a:hover { color: var(--orange); }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ffffff 0%, #eef3f8 100%);
+    }
+    .hero { max-width: 780px; }
+    .badge {
+      display: inline-block;
+      background: rgba(242,140,40,.12);
+      color: var(--orange);
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(34px, 6vw, 62px);
+      color: var(--blue);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+    h1 span { color: var(--orange); }
+    p.subtitle {
+      font-size: 19px;
+      color: #5a6b7c;
+      margin-bottom: 34px;
+    }
+    .buttons a {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 6px;
+    }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-primary:hover { background: var(--blue-light); }
+    .btn-outline { border: 2px solid var(--blue); color: var(--blue); }
+    .btn-outline:hover { background: var(--blue); color: #fff; }
+    .preview-box {
+      margin-top: 50px;
+      background: #fff;
+      border: 1px solid #dde5ed;
+      border-radius: 10px;
+      padding: 26px;
+      box-shadow: 0 10px 30px rgba(10,47,92,.08);
+    }
+    .preview-box h2 { color: var(--blue); font-size: 20px; margin-bottom: 12px; }
+    .preview-box ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .preview-box li {
+      background: #f0f4f8;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    footer {
+      background: var(--blue);
+      color: #c9d6e4;
+      text-align: center;
+      padding: 24px 20px;
+      font-size: 14px;
+    }
+    footer a { color: var(--orange); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">INER<span>GIX</span></div>
+    <nav>
+      <a href="https://inergix.ma">Site actuel</a>
+      <a href="mailto:contact@inergix.ma">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="badge">NOUVEAU SITE EN PRÉPARATION</div>
+      <h1>Une nouvelle boutique<br><span>INERGIX</span> arrive bientôt</h1>
+      <p class="subtitle">
+        Nous préparons une nouvelle expérience en ligne : produits, catégories et services
+        INERGIX dans un site moderne et rapide.
+      </p>
+      <div class="buttons">
+        <a class="btn-primary" href="https://inergix.ma">Voir le site actuel</a>
+        <a class="btn-outline" href="mailto:contact@inergix.ma">Nous contacter</a>
+      </div>
+
+      <div class="preview-box">
+        <h2>Ce que vous allez trouver ici</h2>
+        <ul>
+          <li>Informatique &amp; périphériques</li>
+          <li>MPS &amp; impression</li>
+          <li>Écrans interactifs</li>
+          <li>Solutions LED &amp; affichage</li>
+          <li>Boutique en ligne complète</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 INERGIX — Casablanca, Maroc &nbsp;·&nbsp;
+    <a href="tel:+212522992910">+212 522 992 910</a> &nbsp;·&nbsp;
+    <a href="mailto:contact@inergix.ma">contact@inergix.ma</a>
+  </footer>
+</body>
+</html>
